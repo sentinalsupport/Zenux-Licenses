@@ -28,7 +28,7 @@ The Bot may collect and store certain data to provide its core functionalities, 
 - Message content (when necessary for commands)
 - Server configuration settings
 
-For full details, please refer to our Privacy Policy: https://raw.githubusercontent.com/sentinalsupport/Zenux-Licenses/refs/heads/main/PRIVACY.md
+For full details, please refer to our Privacy Policy: https://github.com/sentinalsupport/Zenux-Licenses/blob/main/PRIVACY.md
 
 ## 5. Data Retention & Deletion
 User data is retained only as long as necessary to provide the Bot's services. You may request deletion of your data by contacting us at https://discord.com/invite/UmqmewYWRd. Data will be removed within 30 days of a valid request.
